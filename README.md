@@ -1,5 +1,16 @@
 # Inter-Process Communication: Shared Memory Between C and Python
 
+
+## Project Developer Information
+
+**Name:** Ahsanul Haque Hasib  
+**Roll:** 2007020  
+**Section:** B  
+**Year:** 4th  
+**Term:** 2nd  
+
+
+
 This project demonstrates inter-process communication (IPC) using POSIX shared memory to enable data sharing between a C program and a Python program. It shows how two different processes written in different languages can efficiently share structured data through shared memory.
 
 ## What This Project Demonstrates
